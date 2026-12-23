@@ -139,39 +139,73 @@
     initHeroSlider(data);
     var allNews = sortNews(data.berita);
 
-    // Berita Utama Portal
+    // Berita Utama Portal (responsif otomatis untuk 1, 2, 3, atau 4+ berita)
     var portal = document.getElementById('home-news-portal');
     if (portal && allNews.length) {
+      if (!document.getElementById('pks-portal-layout-fix')) {
+        var stFix = document.createElement('style');
+        stFix.id = 'pks-portal-layout-fix';
+        stFix.textContent =
+          '.news-portal-grid.is-single{grid-template-columns:1fr;}' +
+          '.news-portal-grid.is-single .news-lead{display:grid;grid-template-columns:1.15fr 1fr;}' +
+          '.news-portal-grid.is-single .news-lead-media{aspect-ratio:auto;min-height:300px;}' +
+          '.news-portal-grid.is-single .news-lead-body{justify-content:center;}' +
+          '.news-portal-grid.is-duo{grid-template-columns:repeat(2,1fr);}' +
+          '.news-portal-grid.is-few .news-side-card{flex:0 0 auto;}' +
+          '@media (max-width:860px){' +
+            '.news-portal-grid.is-duo{grid-template-columns:1fr;}' +
+            '.news-portal-grid.is-single .news-lead{grid-template-columns:1fr;}' +
+            '.news-portal-grid.is-single .news-lead-media{aspect-ratio:16/10;min-height:0;}' +
+          '}';
+        document.head.appendChild(stFix);
+      }
+
       var featured = allNews.filter(function (n) { return n.featured; });
       var lead = featured[0] || allNews[0];
       var side = allNews.filter(function (n) { return n.id !== lead.id; }).slice(0, 3);
-      var leadHref = P.articleHref(lead);
-      portal.innerHTML = '' +
-        '<article class="news-lead">' +
-          '<a class="news-lead-media" href="' + leadHref + '">' + photoCountBadge(lead, false) + '<img src="' + esc(P.resolveUrl(lead.image)) + '" alt="' + esc(lead.title) + '"></a>' +
+
+      portal.classList.toggle('is-single', side.length === 0);
+      portal.classList.toggle('is-duo', side.length === 1);
+      portal.classList.toggle('is-few', side.length === 2);
+
+      function renderBigCard(it, btnLabel) {
+        var h = P.articleHref(it);
+        return '<article class="news-lead">' +
+          '<a class="news-lead-media" href="' + h + '">' + photoCountBadge(it, false) + '<img src="' + esc(P.resolveUrl(it.image)) + '" alt="' + esc(it.title) + '"></a>' +
           '<div class="news-lead-body">' +
             '<div class="news-meta">' +
-              '<a class="cat-badge" href="' + P.newsCatPage(lead.category) + '">' + esc(lead.category) + '</a>' +
-              '<span>' + esc(P.formatDateID(lead.date)) + '</span>' +
-              '<span>&bull; ' + esc(lead.author) + '</span>' +
+              '<a class="cat-badge" href="' + P.newsCatPage(it.category) + '">' + esc(it.category) + '</a>' +
+              '<span>' + esc(P.formatDateID(it.date)) + '</span>' +
+              (it.author ? '<span>&bull; ' + esc(it.author) + '</span>' : '') +
             '</div>' +
-            '<h3 class="news-lead-title"><a href="' + leadHref + '">' + esc(lead.title) + '</a></h3>' +
-            '<p class="news-lead-excerpt">' + esc(lead.excerpt) + '</p>' +
-            '<a class="btn btn-primary btn-sm" style="align-self:flex-start;" href="' + leadHref + '">Baca Berita Utama &rarr;</a>' +
+            '<h3 class="news-lead-title"><a href="' + h + '">' + esc(it.title) + '</a></h3>' +
+            (it.excerpt ? '<p class="news-lead-excerpt">' + esc(it.excerpt) + '</p>' : '') +
+            '<div style="margin-top:auto;padding-top:6px;">' +
+              '<a class="btn btn-primary btn-sm" href="' + h + '">' + btnLabel + ' &rarr;</a>' +
+            '</div>' +
           '</div>' +
-        '</article>' +
-        '<div class="news-side-stack">' +
-          side.map(function (it) {
-            var h = P.articleHref(it);
-            return '<article class="news-side-card">' +
-              '<a class="news-side-thumb" href="' + h + '">' + photoCountBadge(it, true) + '<img src="' + esc(P.resolveUrl(it.image)) + '" alt="' + esc(it.title) + '" loading="lazy"></a>' +
-              '<div>' +
-                '<div class="news-meta"><a class="cat-badge" href="' + P.newsCatPage(it.category) + '">' + esc(it.category) + '</a><span>' + esc(P.formatDateID(it.date)) + '</span></div>' +
-                '<h4 class="news-side-title"><a href="' + h + '">' + esc(it.title) + '</a></h4>' +
-              '</div>' +
-            '</article>';
-          }).join('') +
-        '</div>';
+        '</article>';
+      }
+
+      if (side.length === 0) {
+        portal.innerHTML = renderBigCard(lead, 'Baca Berita Utama');
+      } else if (side.length === 1) {
+        portal.innerHTML = renderBigCard(lead, 'Baca Berita Utama') + renderBigCard(side[0], 'Baca Selengkapnya');
+      } else {
+        portal.innerHTML = renderBigCard(lead, 'Baca Berita Utama') +
+          '<div class="news-side-stack">' +
+            side.map(function (it) {
+              var h = P.articleHref(it);
+              return '<article class="news-side-card">' +
+                '<a class="news-side-thumb" href="' + h + '">' + photoCountBadge(it, true) + '<img src="' + esc(P.resolveUrl(it.image)) + '" alt="' + esc(it.title) + '" loading="lazy"></a>' +
+                '<div>' +
+                  '<div class="news-meta"><a class="cat-badge" href="' + P.newsCatPage(it.category) + '">' + esc(it.category) + '</a><span>' + esc(P.formatDateID(it.date)) + '</span></div>' +
+                  '<h4 class="news-side-title"><a href="' + h + '">' + esc(it.title) + '</a></h4>' +
+                '</div>' +
+              '</article>';
+            }).join('') +
+          '</div>';
+      }
     }
 
     // Profile Intro
