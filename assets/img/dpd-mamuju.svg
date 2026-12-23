@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="d1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101920"/>
+      <stop offset="55%" stop-color="#1E303F"/>
+      <stop offset="100%" stop-color="#0D151B"/>
+    </linearGradient>
+    <radialGradient id="d1glow" cx="76%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#FF5001" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FF5001" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="d1pat" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M26.0 0 L52 26.0 L26.0 52 L0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.065"/>
+      <path d="M26.0 13.0 L39.0 26.0 L26.0 39.0 L13.0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.065"/>
+      <circle cx="26.0" cy="26.0" r="1.5" fill="#ffffff" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#d1bg)"/>
+  <rect width="960" height="540" fill="url(#d1glow)"/>
+  <rect width="960" height="540" fill="url(#d1pat)"/>
+  
+        <circle cx="720.0" cy="216.0" r="259.2" fill="#FF5001" fill-opacity="0.12"/>
+        <rect x="556.8" y="162.0" width="26.88" height="297.0" rx="4" fill="#ffffff" fill-opacity="0.05"/><rect x="609.6" y="189.0" width="26.88" height="297.0" rx="4" fill="#ffffff" fill-opacity="0.07500000000000001"/><rect x="662.4" y="162.0" width="26.88" height="297.0" rx="4" fill="#ffffff" fill-opacity="0.1"/><rect x="715.2" y="189.0" width="26.88" height="297.0" rx="4" fill="#ffffff" fill-opacity="0.05"/><rect x="767.9999999999999" y="162.0" width="26.88" height="297.0" rx="4" fill="#ffffff" fill-opacity="0.07500000000000001"/><rect x="820.8" y="189.0" width="26.88" height="297.0" rx="4" fill="#ffffff" fill-opacity="0.1"/>
+        <path d="M499.20000000000005 172.8 L710.4 86.4 L921.5999999999999 172.8 Z" fill="#ffffff" fill-opacity="0.06"/>
+        <rect x="0" y="421.2" width="960" height="118.8" fill="#000000" fill-opacity="0.26"/>
+        <rect x="0" y="418.5" width="403.2" height="6.48" fill="#FF5001" fill-opacity="0.85"/>
+        
+  <rect x="0" y="534" width="345.59999999999997" height="6" fill="#FF5001"/>
+</svg>

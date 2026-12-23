@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
+  <defs>
+    <linearGradient id="apg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18242E"/>
+      <stop offset="100%" stop-color="#2C3E4C"/>
+    </linearGradient>
+    <pattern id="app" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M18.0 0 L36 18.0 L18.0 36 L0 18.0 Z" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.06"/>
+      <path d="M18.0 9.0 L27.0 18.0 L18.0 27.0 L9.0 18.0 Z" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.06"/>
+      <circle cx="18.0" cy="18.0" r="1.5" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="480" fill="url(#apg)"/>
+  <rect width="400" height="480" fill="url(#app)"/>
+  <circle cx="200" cy="186" r="110" fill="#FF5001" fill-opacity="0.14"/>
+  <circle cx="200" cy="176" r="66" fill="#CBD5E1" fill-opacity="0.90"/>
+  <path d="M68 480 C68 352 126 286 200 286 C274 286 332 352 332 480 Z" fill="#CBD5E1" fill-opacity="0.88"/>
+  <path d="M168 289 L200 342 L232 289 Z" fill="#FF5001"/>
+  <rect x="0" y="468" width="400" height="12" fill="#FF5001"/>
+</svg>

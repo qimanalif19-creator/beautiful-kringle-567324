@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="n4bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14212B"/>
+      <stop offset="55%" stop-color="#1F3B4D"/>
+      <stop offset="100%" stop-color="#0E171E"/>
+    </linearGradient>
+    <radialGradient id="n4glow" cx="76%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="n4pat" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M26.0 0 L52 26.0 L26.0 52 L0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.065"/>
+      <path d="M26.0 13.0 L39.0 26.0 L26.0 39.0 L13.0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.065"/>
+      <circle cx="26.0" cy="26.0" r="1.5" fill="#ffffff" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="600" fill="url(#n4bg)"/>
+  <rect width="960" height="600" fill="url(#n4glow)"/>
+  <rect width="960" height="600" fill="url(#n4pat)"/>
+  
+        <circle cx="153.6" cy="132.0" r="204.00000000000003" fill="#38BDF8" fill-opacity="0.12"/>
+        <rect x="537.6" y="456.0" width="40.32" height="96.0" rx="6" fill="#ffffff" fill-opacity="0.08"/><rect x="600.0" y="402.0" width="40.32" height="150.0" rx="6" fill="#ffffff" fill-opacity="0.10500000000000001"/><rect x="662.4000000000001" y="348.00000000000006" width="40.32" height="203.99999999999997" rx="6" fill="#ffffff" fill-opacity="0.13"/><rect x="724.8000000000001" y="294.0" width="40.32" height="258.00000000000006" rx="6" fill="#ffffff" fill-opacity="0.15500000000000003"/><rect x="787.2" y="240.0" width="40.32" height="312.0" rx="6" fill="#38BDF8" fill-opacity="0.28"/>
+        <path d="M518.4000000000001 420.0 Q691.1999999999999 312.0 864.0 144.0" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="864.0" cy="144.0" r="7" fill="#38BDF8"/>
+        <path d="M0 516.0 L960 516.0 L960 600 L0 600 Z" fill="#000000" fill-opacity="0.24"/>
+        
+  <rect x="0" y="594" width="345.59999999999997" height="6" fill="#38BDF8"/>
+</svg>

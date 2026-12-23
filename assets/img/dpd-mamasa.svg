@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="d4bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B2418"/>
+      <stop offset="55%" stop-color="#2E4326"/>
+      <stop offset="100%" stop-color="#10170E"/>
+    </linearGradient>
+    <radialGradient id="d4glow" cx="76%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#4ADE80" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="d4pat" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M26.0 0 L52 26.0 L26.0 52 L0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.065"/>
+      <path d="M26.0 13.0 L39.0 26.0 L26.0 39.0 L13.0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.065"/>
+      <circle cx="26.0" cy="26.0" r="1.5" fill="#ffffff" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#d4bg)"/>
+  <rect width="960" height="540" fill="url(#d4glow)"/>
+  <rect width="960" height="540" fill="url(#d4pat)"/>
+  
+        <circle cx="230.39999999999998" cy="162.0" r="140.4" fill="#4ADE80" fill-opacity="0.18"/>
+        <polygon points="0,421.2 172.79999999999998,248.4 364.8,399.6 576.0,205.2 787.1999999999999,388.8 960,259.2 960,540 0,540" fill="#000000" fill-opacity="0.18"/>
+        <polygon points="0,475.2 268.8,324.0 499.20000000000005,453.59999999999997 710.4,302.40000000000003 960,432.0 960,540 0,540" fill="#4ADE80" fill-opacity="0.16"/>
+        <path d="M76.8 496.8 Q432.0 421.2 960 486.0 L960 540 L0 540 Z" fill="#000000" fill-opacity="0.24"/>
+        
+  <rect x="0" y="534" width="345.59999999999997" height="6" fill="#4ADE80"/>
+</svg>

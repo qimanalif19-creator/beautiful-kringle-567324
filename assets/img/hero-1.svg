@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" width="1600" height="760" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="h1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C141A"/>
+      <stop offset="55%" stop-color="#14222D"/>
+      <stop offset="100%" stop-color="#1E2D38"/>
+    </linearGradient>
+    <radialGradient id="h1glow" cx="76%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#FF5001" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FF5001" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="h1pat" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M26.0 0 L52 26.0 L26.0 52 L0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.065"/>
+      <path d="M26.0 13.0 L39.0 26.0 L26.0 39.0 L13.0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.065"/>
+      <circle cx="26.0" cy="26.0" r="1.5" fill="#ffffff" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="760" fill="url(#h1bg)"/>
+  <rect width="1600" height="760" fill="url(#h1glow)"/>
+  <rect width="1600" height="760" fill="url(#h1pat)"/>
+  
+        <rect x="1024.0" y="-76.0" width="800.0" height="988.0" rx="60" transform="rotate(14 1280.0 380.0)" fill="#FF5001" fill-opacity="0.15"/>
+        <circle cx="1312.0" cy="349.6" r="334.4" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="2"/>
+        <circle cx="1312.0" cy="349.6" r="228.0" fill="none" stroke="#FF5001" stroke-opacity="0.28" stroke-width="3"/>
+        <path d="M1184.0 182.4 A182.4 182.4 0 0 0 1184.0 516.8000000000001 A144.4 144.4 0 0 1 1184.0 182.4 Z" fill="#ffffff" fill-opacity="0.12"/>
+        <path d="M1440.0 182.4 A182.4 182.4 0 0 1 1440.0 516.8000000000001 A144.4 144.4 0 0 0 1440.0 182.4 Z" fill="#ffffff" fill-opacity="0.12"/>
+        <path d="M0 623.1999999999999 L1600 501.6 L1600 760 L0 760 Z" fill="#000000" fill-opacity="0.20"/>
+        
+  <rect x="0" y="754" width="576.0" height="6" fill="#FF5001"/>
+</svg>

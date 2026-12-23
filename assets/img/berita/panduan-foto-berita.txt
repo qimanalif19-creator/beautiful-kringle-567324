@@ -1,0 +1,14 @@
+FOLDER FOTO BERITA — DPW PKS PROVINSI SULAWESI BARAT
+====================================================
+
+Simpan file foto dokumentasi berita (disarankan JPG/WebP ukuran 100-300 KB)
+di dalam folder ini bila sebuah berita memuat banyak foto agar ukuran
+assets/js/data.js tetap ringan saat di-deploy ke Netlify/hosting.
+
+Contoh penggunaan di admin.html -> Tambah/Edit Berita -> kolom URL / Path:
+  assets/img/berita/rapat-1.jpg
+  assets/img/berita/rapat-2.jpg
+  assets/img/berita/rapat-3.jpg
+
+Atau bisa langsung unggah beberapa foto sekaligus dari tombol pilih file /
+drag-and-drop (otomatis dikompresi oleh browser ke dalam data.js).

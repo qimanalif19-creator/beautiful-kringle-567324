@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="p5bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1930"/>
+      <stop offset="55%" stop-color="#352A54"/>
+      <stop offset="100%" stop-color="#101320"/>
+    </linearGradient>
+    <radialGradient id="p5glow" cx="76%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#FF5001" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FF5001" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="p5pat" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M26.0 0 L52 26.0 L26.0 52 L0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.065"/>
+      <path d="M26.0 13.0 L39.0 26.0 L26.0 39.0 L13.0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.065"/>
+      <circle cx="26.0" cy="26.0" r="1.5" fill="#ffffff" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="520" fill="url(#p5bg)"/>
+  <rect width="800" height="520" fill="url(#p5glow)"/>
+  <rect width="800" height="520" fill="url(#p5pat)"/>
+  
+        <rect x="512.0" y="-52.0" width="400.0" height="676.0" rx="60" transform="rotate(14 640.0 260.0)" fill="#FF5001" fill-opacity="0.15"/>
+        <circle cx="656.0" cy="239.20000000000002" r="228.8" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="2"/>
+        <circle cx="656.0" cy="239.20000000000002" r="156.0" fill="none" stroke="#FF5001" stroke-opacity="0.28" stroke-width="3"/>
+        <path d="M592.0 124.8 A124.8 124.8 0 0 0 592.0 353.6 A98.8 98.8 0 0 1 592.0 124.8 Z" fill="#ffffff" fill-opacity="0.12"/>
+        <path d="M720.0 124.8 A124.8 124.8 0 0 1 720.0 353.6 A98.8 98.8 0 0 0 720.0 124.8 Z" fill="#ffffff" fill-opacity="0.12"/>
+        <path d="M0 426.4 L800 343.2 L800 520 L0 520 Z" fill="#000000" fill-opacity="0.20"/>
+        
+  <rect x="0" y="514" width="288.0" height="6" fill="#FF5001"/>
+</svg>

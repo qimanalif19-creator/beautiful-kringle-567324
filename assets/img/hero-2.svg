@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" width="1600" height="760" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="h2bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#092118"/>
+      <stop offset="55%" stop-color="#0F3D2A"/>
+      <stop offset="100%" stop-color="#101920"/>
+    </linearGradient>
+    <radialGradient id="h2glow" cx="76%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#FF5001" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FF5001" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="h2pat" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M26.0 0 L52 26.0 L26.0 52 L0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.065"/>
+      <path d="M26.0 13.0 L39.0 26.0 L26.0 39.0 L13.0 26.0 Z" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.065"/>
+      <circle cx="26.0" cy="26.0" r="1.5" fill="#ffffff" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="760" fill="url(#h2bg)"/>
+  <rect width="1600" height="760" fill="url(#h2glow)"/>
+  <rect width="1600" height="760" fill="url(#h2pat)"/>
+  
+        <circle cx="1248.0" cy="212.8" r="243.20000000000002" fill="#FF5001" fill-opacity="0.14"/>
+        <circle cx="1248.0" cy="212.8" r="152.0" fill="#ffffff" fill-opacity="0.06"/>
+        <path d="M0 486.40000000000003 Q352.0 380.0 768.0 486.40000000000003 T1600 440.79999999999995 L1600 760 L0 760 Z" fill="#FF5001" fill-opacity="0.18"/>
+        <path d="M0 577.6 Q480.0 501.6 992.0 592.8000000000001 T1600 547.1999999999999 L1600 760 L0 760 Z" fill="#000000" fill-opacity="0.22"/>
+        <path d="M0 653.6 Q400.0 608.0 880.0000000000001 668.8 T1600 638.4 L1600 760 L0 760 Z" fill="#000000" fill-opacity="0.26"/>
+        
+  <rect x="0" y="754" width="576.0" height="6" fill="#FF5001"/>
+</svg>
